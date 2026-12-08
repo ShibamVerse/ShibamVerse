@@ -1,6 +1,12 @@
-👋 Hey, I'm Shibam!
+⚡ Hey, I'm Shibam!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=Welcome%20To%20ShibamVerse&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>🚀 Aspiring AI Engineer | Web Development Enthusiast
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A18,50:063B52,100:00E5FF&height=200&section=header&text=SHIBAMVERSE&fontSize=42&fontColor=00E5FF&animation=fadeIn&fontAlignY=38" width="100%"/>
+</p><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Aspiring+AI+Engineer;Web+Development+Enthusiast;Future+Tech+Innovator;Always+Learning+And+Building" />
+</p><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShibamVerse&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge" />
+</p>🚀 Aspiring AI Engineer | Web Development Enthusiast
 
 Welcome To My GitHub Profile! I'm Shibam, A College Student Passionate About Technology, Creativity, And Building Things For The Digital World.
 
@@ -19,12 +25,12 @@ I Believe In Learning By Building And Improving Every Day.
 
 Currently Working With
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
 </p>Exploring Next
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,python,git,github" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,git,github&theme=dark" />
 </p>---
 
 🎯 My Learning Journey
@@ -48,29 +54,71 @@ Currently Working With
 
 ---
 
+🎮 My 2026 Goals
+
+- [ ] Build My First Complete Website
+- [ ] Improve My JavaScript Skills
+- [ ] Learn Python Programming
+- [ ] Explore Artificial Intelligence
+- [ ] Create Interesting GitHub Projects
+- [ ] Become A Better Problem Solver
+
+---
+
+🚀 Featured Projects
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECTS-COMING%20SOON-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
+</p>More Projects Will Be Added As I Continue Learning And Building!
+
+---
+
 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShibamVerse&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShibamVerse&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ShibamVerse&show_icons=true&theme=transparent&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=00E5FF&bg_color=050A18" width="49%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShibamVerse&layout=compact&theme=transparent&title_color=00E5FF&text_color=FFFFFF&border_color=00E5FF&bg_color=050A18" width="49%"/>
 </p>---
 
 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShibamVerse&theme=tokyonight&hide_border=true" width="80%"/>
+  <img src="https://streak-stats.demolab.com?user=ShibamVerse&theme=transparent&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&border=00E5FF&background=050A18" width="80%"/>
+</p>---
+
+🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ShibamVerse&theme=onestar&no-frame=true&no-bg=true&margin-w=8&title_color=00E5FF" width="100%"/>
+</p>---
+
+🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ShibamVerse/ShibamVerse/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
 </p>---
 
 📬 Contact With Me
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CONTACT-GitHub-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
 </p><p align="center">
-  <code>shibammacbookk44@gmail.com</code>
+  Feel Free To Explore My Public Repositories!
+</p>---
+
+⚡ Developer Mindset
+
+<p align="center">
+  <b>THINK • CODE • CREATE • INNOVATE</b>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-00E5FF?style=for-the-badge&labelColor=050A18" />
+  <img src="https://img.shields.io/badge/FOCUS-WEB%20%26%20AI-00E5FF?style=for-the-badge&labelColor=050A18" />
 </p>---
 
 ⭐ Thanks For Visiting My Profile!
 
-Keep Learning. Keep Building. Keep Growing. 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=100&section=footer" width="100%"/>
+<p align="center">
+  **Keep Learning. Keep Building. Keep Growing.** 🚀
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:063B52,100:050A18&height=120&section=footer" width="100%"/>
+</p>
