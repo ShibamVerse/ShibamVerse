@@ -79,16 +79,32 @@ Currently Working With
   <img src="https://streak-stats.demolab.com?user=ShibamVerse&theme=transparent&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&border=00E5FF&background=050A18" width="80%"/>
 </p>---
 
-📬 Contact With Me
+📬 CONTACT ME
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <b>Let's Connect And Stay In Touch!</b>
+</p><p align="center">
+  <a href="mailto:shibammacbookk44@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-EMAIL%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836&color=D14836" />
+  </a>
+</p><p align="center">
+  <a href="https://wa.me/917076963085">
+    <img src="https://img.shields.io/badge/WHATSAPP-CHAT%20WITH%20ME-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366&color=25D366" />
+  </a>
+</p><p align="center">
+  <a href="https://x.com/Shibam_500k">
+    <img src="https://img.shields.io/badge/X-FOLLOW%20ME-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=000000&color=000000" />
+  </a>
 </p><p align="center">
   <code>shibammacbookk44@gmail.com</code>
+</p><p align="center">
+  <a href="https://x.com/Shibam_500k">
+    <b>@Shibam_500k</b>
+  </a>
 </p>---
 
-
 <p align="center">
-  <img src="https://img.shields.io/badge/CONTACT-GitHub-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
+  <img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20PROFILE-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
 </p><p align="center">
   Feel Free To Explore My Public Repositories!
 </p>---
@@ -105,7 +121,7 @@ Currently Working With
 ⭐ Thanks For Visiting My Profile!
 
 <p align="center">
-  **Keep Learning. Keep Building. Keep Growing.** 🚀
+  <b>Keep Learning. Keep Building. Keep Growing. 🚀</b>
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:063B52,100:050A18&height=120&section=footer" width="100%"/>
 </p>
