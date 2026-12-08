@@ -54,7 +54,7 @@ Currently Working With
 
 ---
 
-🎮 My 2026 Goals
+🎮 My 2027 Goals
 
 - [ ] Build My First Complete Website
 - [ ] Improve My JavaScript Skills
@@ -73,32 +73,19 @@ Currently Working With
 
 ---
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShibamVerse&show_icons=true&theme=transparent&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&border_color=00E5FF&bg_color=050A18" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShibamVerse&layout=compact&theme=transparent&title_color=00E5FF&text_color=FFFFFF&border_color=00E5FF&bg_color=050A18" width="49%"/>
-</p>---
-
 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ShibamVerse&theme=transparent&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA&border=00E5FF&background=050A18" width="80%"/>
 </p>---
 
-🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShibamVerse&theme=onestar&no-frame=true&no-bg=true&margin-w=8&title_color=00E5FF" width="100%"/>
-</p>---
-
-🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ShibamVerse/ShibamVerse/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
-</p>---
-
 📬 Contact With Me
+<p align="center">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</p><p align="center">
+  <code>shibammacbookk44@gmail.com</code>
+</p>---
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/CONTACT-GitHub-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
